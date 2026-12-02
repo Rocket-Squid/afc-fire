@@ -58,7 +58,7 @@ export default function Brand() {
               <div className="col-12">
                 <div className="brand-item">
                   <a
-                    href="https://www.nsi.org.uk/company-finder/?at=&type=quick&familyType=&town-postcode=&Lo=&La=&sortby=distance&range=2&search=company&company-name=AFC+Fire"
+                    href="https://www.nsi.org.uk/company-finder/?at=&type=quick&familyType=&town-postcode=&Lo=&La=&sortby=distance&range=2&search=company&company-name=AFC+Fire&nsi-finder=%2Fcompanies%2F9380aaad-0053-46b7-9336-24f651a97366"
                     target="_blank"
                     rel="noopener noreferrer"
                     style={{

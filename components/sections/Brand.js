@@ -78,10 +78,24 @@ export default function Brand() {
               </div>
               <div className="col-12">
                 <div className="brand-item">
-                  <img
-                    src="/assets/img/accreditation/NSI-SILVER-UKAS-transparent.png"
-                    alt="NSI Silver UKAS"
-                  />
+                  <a
+                    href="/assets/documents/accreditation/nsi-sp205-afc-fire-and-security.pdf"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    title="NSI SP205 certificate"
+                    style={{
+                      cursor: "pointer",
+                      height: "100%",
+                      width: "100%",
+                      alignContent: "center",
+                      justifyItems: "center",
+                    }}
+                  >
+                    <img
+                      src="/assets/img/accreditation/NSI-SILVER-UKAS-transparent.png"
+                      alt="NSI Silver UKAS certificate"
+                    />
+                  </a>
                 </div>
               </div>
               <div className="col-12">
